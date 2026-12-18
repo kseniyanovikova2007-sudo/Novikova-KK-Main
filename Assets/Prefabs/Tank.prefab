@@ -26,7 +26,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5457404089226580}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.000000119209275, y: 0.0056922226, z: -0, w: -0.9999838}
+  m_LocalRotation: {x: 0, y: 0, z: 0.00829018, w: 0.99996567}
   m_LocalPosition: {x: 0.37, y: -0.233, z: 1.673}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -34,7 +34,7 @@ Transform:
   - {fileID: 8168173098902870971}
   - {fileID: 588197083902351361}
   m_Father: {fileID: 7917164902533231078}
-  m_LocalEulerAnglesHint: {x: 0, y: -0.652, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.95}
 --- !u!120 &3728111138975519411
 LineRenderer:
   serializedVersion: 2
@@ -766,7 +766,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2014789333217509947}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -74.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -774,8 +774,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
+  m_AnchoredPosition: {x: -44, y: -125.18}
+  m_SizeDelta: {x: 30, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4917407768810183209
 CanvasRenderer:
